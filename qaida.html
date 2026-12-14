@@ -161,6 +161,18 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);
 .nrow select{flex:1;min-width:0;text-overflow:ellipsis}
 .nrow .next{background:var(--grn);color:#fff;border-color:var(--grn);white-space:nowrap}
 .nrow button:disabled{opacity:.4}
+.nrow button,.nrow select{min-height:3.1rem;transition:transform .12s ease,background .2s ease,border-color .2s ease}
+.nrow button:active,.tools button:active,.pick button:active{transform:scale(.96)}
+#nPrev,#nHome{white-space:nowrap;font-weight:700}
+#nPrev{border-color:var(--grn);color:var(--grn);background:var(--grnS)}
+.backbtn{display:inline-flex;align-items:center;gap:.35rem;padding:.55rem .95rem;border-radius:999px;
+  border:1.5px solid var(--grn);background:var(--grnS);color:var(--grn);font-weight:700;font-size:.92rem;
+  text-decoration:none;transition:transform .12s ease,background .2s ease;flex:0 0 auto}
+.backbtn:active{transform:scale(.96)}
+.gate .backhome{display:inline-block;margin-top:1.1rem;color:var(--grn);font-weight:700;
+  text-decoration:none;font-size:.95rem;padding:.5rem 1rem}
+#page{animation:pageIn .28s ease both}
+@keyframes pageIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .foot{text-align:center;font-size:.72rem;color:var(--mut);margin-top:.35rem}
 
 /* ============ হোম ============ */
@@ -191,6 +203,7 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);
       <button class="st" id="bSt" type="button"><span class="dot"></span> ছাত্র</button>
       <button class="us" id="bUs" type="button"><span class="dot"></span> উস্তাদ</button>
     </div>
+    <a class="backhome" href="index.html">← হোমে ফিরে যান</a>
     <div class="code" id="codeBox">
       <input id="codeIn" type="text" placeholder="উস্তাদের কোড" autocomplete="off">
       <button class="go" id="codeGo" type="button">প্রবেশ করুন</button>
@@ -201,6 +214,7 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);
 
 <header id="hd" hidden>
   <div class="hd1">
+    <a class="backbtn" href="index.html" title="হোমে ফিরে যান">← ফিরে যান</a>
     <div class="brand">ا</div>
     <div class="btitle"><h1>আলিফিয়া ইলম</h1><span id="branch">কায়দা শাখা</span></div>
     <div class="tools">
@@ -221,8 +235,8 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);
 
 <nav id="nav" hidden>
   <div class="nrow">
-    <button id="nHome" type="button">হোম</button>
-    <button id="nPrev" type="button">‹</button>
+    <button id="nHome" type="button">⌂ হোম</button>
+    <button id="nPrev" type="button">‹ আগের</button>
     <select id="nSel"></select>
     <button id="nNext" class="next" type="button">পরের ›</button>
   </div>

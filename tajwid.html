@@ -79,13 +79,18 @@ body{margin:0;background:var(--bg);color:var(--ink);
 .nb{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:11px;
  min-height:46px;padding:7px 14px;font-family:inherit;font-size:.9em;cursor:pointer;line-height:1.6}
 .nb[disabled]{opacity:.35}
+.tb.backlbl,.nb.prevlbl{white-space:nowrap;font-weight:700;color:var(--grn);border-color:var(--grn);background:var(--grnS)}
+.tb,.nb{transition:transform .12s ease,background .2s ease}
+.tb:active,.nb:active{transform:scale(.96)}
+#page{animation:pageIn .28s ease both}
+@keyframes pageIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .nb.mid{flex:1;background:var(--grnS);color:var(--grn);font-weight:600;min-width:0;border-color:transparent}
 </style>
 </head>
 <body>
 
 <div class="top">
-  <button class="tb" id="back">←</button>
+  <button class="tb backlbl" id="back">← ফিরে যান</button>
   <div class="tt"><b id="tN">তাজবীদ</b><i id="tS">সূচিপত্র</i></div>
   <button class="tb" id="fz">অ</button>
   <button class="tb" id="th">☾</button>
@@ -94,7 +99,7 @@ body{margin:0;background:var(--bg);color:var(--ink);
 <div class="wrap" id="page"></div>
 
 <div class="nav">
-  <button class="nb" id="prev">←</button>
+  <button class="nb prevlbl" id="prev">← আগের</button>
   <button class="nb mid" id="mid">সূচিপত্র</button>
   <button class="nb" id="next">পরের →</button>
 </div>
@@ -344,7 +349,7 @@ function drawChap(i){
  page.innerHTML=h;
  $('tN').textContent=c.t;$('tS').textContent=bn(i+1)+' / '+bn(T.length);
  $('prev').disabled=(i===0);$('next').disabled=(i===T.length-1);
- $('prev').textContent='←';$('next').textContent='পরের →';
+ $('prev').textContent='← আগের';$('next').textContent='পরের →';
 }
 
 function go(i,keep){
