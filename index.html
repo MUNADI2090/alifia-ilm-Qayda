@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#0E4D3A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#FBF8F1; --card:#FFFFFF; --ink:#0A1710; --sub:#46584E;
@@ -113,8 +113,10 @@ body.dark .role .tick{color:var(--gold2)}
   background:linear-gradient(90deg,var(--gold),var(--gold2));transform:scaleX(0);transition:.3s}
 .sec:active{transform:translateY(-2px)}
 .sec:active::after{transform:none}
-.sec .sico{font-family:'Amiri',serif;font-size:32px;color:var(--gold);line-height:1;
-  margin-bottom:8px;display:block}
+.sec .sico{font-family:'Aref Ruqaa','Amiri',serif;font-size:36px;line-height:1.7;
+  margin-bottom:6px;display:block;
+  background:linear-gradient(180deg,var(--gold2),var(--gold));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
 body.dark .sec .sico{color:var(--gold2)}
 .sec b{display:block;font-size:16px;font-weight:600;margin-bottom:2px;color:var(--ink)}
 .sec span{font-size:12.5px;color:var(--sub);font-weight:400;line-height:1.6;display:block}
@@ -216,15 +218,15 @@ body.dark .toast{background:#F3F8F5;color:#0B1713}
 <section style="padding-top:6px">
   <div class="wrap">
     <div class="eyebrow">বিভাগসমূহ</div>
-    <h2>কোথায় যেতে চান?</h2>
+    <h2>কী পড়তে চান?</h2>
     <div class="sectors">
-      <a class="sec lock" href="qaida.html"><span class="sico">ﺍ ﺏ</span><b>ক্বায়দা</b><span>হরফ থেকে তাজবীদ</span></a>
-      <a class="sec lock" href="dua.html"><span class="sico">ﺩ</span><b>দোয়া ও মাসায়েল</b><span>দৈনন্দিন আমল</span></a>
-      <a class="sec lock" href="namaz.html"><span class="sico">ﺹ</span><b>নামাজের সূরা</b><span>ছোট সূরাসমূহ</span></a>
-      <a class="sec lock" href="surah.html"><span class="sico">ﻕ</span><b>বড় সূরা</b><span>ইয়াসীন · মুলক · ওয়াকিয়া</span></a>
-      <a class="sec lock" href="hadith.html"><span class="sico">ﺡ</span><b>হাদীস</b><span>৪০+ নির্বাচিত হাদীস</span></a>
-      <a class="sec" href="names.html"><span class="sico">ٱللَّٰه</span><b>৯৯ নাম ও ৬ কালিমা</b><span>অর্থসহ মুখস্থ করুন</span></a>
-      <a class="sec lock" href="admin.html"><span class="sico">ﻥ</span><b>পরিচালনা</b><span>ছাত্র ও পাঠ ব্যবস্থাপনা</span></a>
+      <a class="sec" href="qaida.html"><span class="sico">اِقْرَأْ</span><b>ক্বায়দা</b><span>হরফ থেকে তাজবীদ</span></a>
+      <a class="sec" href="dua.html"><span class="sico">دُعَاء</span><b>দোয়া ও মাসায়েল</b><span>দৈনন্দিন আমল</span></a>
+      <a class="sec" href="namaz.html"><span class="sico">صَلَاة</span><b>নামাজের সূরা</b><span>ছোট সূরাসমূহ</span></a>
+      <a class="sec" href="surah.html"><span class="sico">سُورَة</span><b>বড় সূরা</b><span>ইয়াসীন · মুলক · ওয়াকিয়া</span></a>
+      <a class="sec" href="hadith.html"><span class="sico">حَدِيث</span><b>হাদীস</b><span>৪০+ নির্বাচিত হাদীস</span></a>
+      <a class="sec" href="names.html"><span class="sico">أَسْمَاء</span><b>আল্লাহর ৯৯ নাম</b><span>অর্থসহ মুখস্থ করুন</span></a>
+      <a class="sec" href="admin.html"><span class="sico">إِدَارَة</span><b>পরিচালনা</b><span>ছাত্র ও পাঠ ব্যবস্থাপনা</span></a>
     </div>
   </div>
 </section>
